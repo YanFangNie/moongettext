@@ -1,6 +1,6 @@
 # Compatibility matrix
 
-This document records what `moongettext` 0.1.0 accepts, normalizes, emits, or
+This document records what `moongettext` 0.1.x accepts, normalizes, emits, or
 deliberately leaves out. It is a scope statement, not a claim of drop-in
 compatibility with every historical `gettext` implementation.
 
@@ -99,4 +99,3 @@ translation to the wrong source string.
 - <https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html>
 - <https://www.gnu.org/software/gettext/manual/html_node/MO-Files.html>
 - <https://www.gnu.org/software/gettext/manual/html_node/Plural-forms.html>
-
