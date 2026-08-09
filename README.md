@@ -1,5 +1,8 @@
 # moongettext
 
+[![CI](https://github.com/YanFangNie/moongettext/actions/workflows/ci.yml/badge.svg)](https://github.com/YanFangNie/moongettext/actions/workflows/ci.yml)
+[![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 `moongettext` 是一个用 MoonBit 编写的 GNU gettext 目录工具库。
 它可以解析和写出 PO/POT 文本、编译和读取 MO revision 0 二进制，
 并提供复数规则、目录校验、模板合并和运行时翻译查询。
@@ -78,7 +81,12 @@ moon package --frozen
 
 本文件用于 GitHub、GitLink 等代码托管平台的项目首页。
 更完整的 API 说明、兼容边界和可由 MoonBit 工具链检查的示例，
-请阅读 [README.mbt.md](README.mbt.md)。
+请阅读 [README.mbt.md](README.mbt.md)。具体兼容范围、内部数据流和验收复现记录见
+[docs/compatibility.md](docs/compatibility.md)、
+[docs/architecture.md](docs/architecture.md) 和
+[docs/verification.md](docs/verification.md)。贡献规则、安全策略和版本记录见
+[CONTRIBUTING.md](CONTRIBUTING.md)、[SECURITY.md](SECURITY.md) 与
+[CHANGELOG.md](CHANGELOG.md)。
 
 ## 来源说明
 
